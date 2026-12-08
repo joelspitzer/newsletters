@@ -75,6 +75,27 @@
             color: #245580;
         }
 
+        .pdf-viewer {
+            display: block;
+            width: 100%;
+            max-width: 900px;
+            height: 1200px;
+            margin: 20px auto;
+            border: 1px solid #aaa;
+        }
+
+        .pdf-link {
+            font-size: 18px;
+            font-weight: bold;
+            margin: 20px auto;
+        }
+
+        @media (max-width: 600px) {
+            .pdf-viewer {
+                height: 550px;
+            }
+        }
+
         footer {
             margin: 30px auto;
             font-size: 14px;
@@ -249,6 +270,44 @@
              loading="lazy">
     </a>
     <p><a href="2026-12-08.png">View full-size edition</a></p>
+</section>
+
+<!-- December 8, 2026 — Special Announcement -->
+
+<section>
+    <h2>December 8, 2026 — Special Announcement</h2>
+
+    <h3>Please Return Flatbed Carts</h3>
+
+    <p>
+        A Friendly Reminder from the Board of Directors
+    </p>
+
+    <p class="pdf-link">
+        <a href="returncart2.pdf" target="_blank" rel="noopener">
+            View full-size announcement (PDF)
+        </a>
+    </p>
+
+    <object data="returncart2.pdf"
+            type="application/pdf"
+            class="pdf-viewer"
+            aria-label="Please Return Flatbed Carts — A Friendly Reminder from the Board of Directors">
+
+        <p>
+            <a href="returncart2.pdf" target="_blank" rel="noopener">
+                Click here to view the announcement.
+            </a>
+        </p>
+
+    </object>
+
+    <p>
+        <a href="returncart2.pdf" download>
+            Download printable PDF
+        </a>
+    </p>
+
 </section>
 
 <!-- ADD FUTURE NEWSLETTERS HERE -->
